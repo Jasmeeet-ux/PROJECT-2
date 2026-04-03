@@ -1,0 +1,20 @@
+{
+  "name": "IceCream Hub",
+  "short_name": "IceCream",
+  "start_url": "/icecream/index.php",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ff4f7b",
+  "icons": [
+    {
+      "src": "/icecream/assets/images/flavor-1.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/icecream/assets/images/hero-1.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
